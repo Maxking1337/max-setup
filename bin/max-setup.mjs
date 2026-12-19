@@ -415,7 +415,11 @@ async function patchViteConfig(relPath, rendererSrcRel, summary) {
   }
 
   if (!content.includes('svgr(')) {
-    content = content.replace(/\bplugins\s*:\s*\[/, `plugins: [\n      svgr(),`);
+    if (/\breact\s*\(/.test(content)) {
+      content = content.replace(/\breact\s*\(/, `svgr(), react(`);
+    } else {
+      content = content.replace(/\bplugins\s*:\s*\[/, `plugins: [\n      svgr(),`);
+    }
   }
 
   if (!content.includes('custom-jsx/jsx-runtime')) {
