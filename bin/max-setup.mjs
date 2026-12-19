@@ -15,6 +15,7 @@ const CORE_DEPS = {
 };
 
 const CORE_DEV_DEPS = {
+  '@types/node': '^26.6.11',
   '@types/react': '^19.3.3',
   '@types/react-dom': '^19.3.0',
   '@vitejs/plugin-react': '^6.3.0',
