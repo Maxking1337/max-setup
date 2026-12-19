@@ -1,13 +1,14 @@
 {
-    "name":  "max-setup",
-    "version":  "1.0.0",
-    "description":  "Global CLI for React + Vite + custom-jsx + SVGR + @hakit project setup",
-    "type":  "module",
-    "bin":  {
-                "max-setup":  "./bin/max-setup.mjs"
-            },
-    "files":  [
-                  "bin",
-                  "template"
-              ]
+  "name": "max-setup",
+  "version": "2.0.0",
+  "description": "Minimal setup CLI for React + Vite/Electron-Vite (custom-jsx, SVGR, Sass, oxlint, Prettier)",
+  "type": "module",
+  "bin": {
+    "max-setup": "./bin/max-setup.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ]
 }
