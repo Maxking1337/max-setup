@@ -202,7 +202,7 @@ async function setupPackageJson(summary) {
     return;
   }
 
-  const raw = await readFile(pkgPath, 'utf8');
+  const raw = (await readFile(pkgPath, 'utf8')).replace(/^\uFEFF/, '');
   const pkg = JSON.parse(raw);
   const deps = { ...(pkg.dependencies ?? {}) };
   const devDeps = { ...(pkg.devDependencies ?? {}) };
@@ -293,7 +293,7 @@ async function patchTsconfigFile(relPath, rendererSrcRel, summary) {
     return false;
   }
 
-  const raw = await readFile(fullPath, 'utf8');
+  const raw = (await readFile(fullPath, 'utf8')).replace(/^\uFEFF/, '');
   let parsed;
   try {
     parsed = JSON.parse(stripJsonCommentsAndTrailingCommas(raw));
