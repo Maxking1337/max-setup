@@ -1,0 +1,38 @@
+{
+    "name":  "ha-dashboard",
+    "private":  true,
+    "version":  "0.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "tsc -b \u0026\u0026 vite build",
+                    "lint":  "oxlint",
+                    "preview":  "vite preview",
+                    "prettier":  "prettier --write .",
+                    "sync":  "npx tsx scripts/sync-types.ts",
+                    "prebuild":  "npm run prettier",
+                    "deploy":  "npx tsx scripts/deploy.ts"
+                },
+    "dependencies":  {
+                         "@hakit/components":  "^6.0.2",
+                         "@hakit/core":  "^6.1.0",
+                         "react":  "^19.3.1",
+                         "react-dom":  "^19.3.1"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^26.6.11",
+                            "@types/react":  "^19.3.3",
+                            "@types/react-dom":  "^19.3.0",
+                            "@vitejs/plugin-react":  "^6.3.0",
+                            "chalk":  "^6.0.1",
+                            "dotenv":  "^18.0.10",
+                            "node-scp":  "^1.0.0",
+                            "oxlint":  "^1.94.0",
+                            "prettier":  "^3.10.2",
+                            "prompts":  "^2.4.2",
+                            "sass":  "^1.108.2",
+                            "typescript":  "~7.0.2",
+                            "vite":  "^8.4.0",
+                            "vite-plugin-svgr":  "^5.2.0"
+                        }
+}

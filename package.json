@@ -1,0 +1,13 @@
+{
+    "name":  "max-setup",
+    "version":  "1.0.0",
+    "description":  "Global CLI for React + Vite + custom-jsx + SVGR + @hakit project setup",
+    "type":  "module",
+    "bin":  {
+                "max-setup":  "./bin/max-setup.mjs"
+            },
+    "files":  [
+                  "bin",
+                  "template"
+              ]
+}
